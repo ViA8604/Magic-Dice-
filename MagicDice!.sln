@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MagicDice!", "MagicDice!.csproj", "{ED287F81-92D0-4536-AD7C-8D35063198FB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED287F81-92D0-4536-AD7C-8D35063198FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED287F81-92D0-4536-AD7C-8D35063198FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED287F81-92D0-4536-AD7C-8D35063198FB}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{ED287F81-92D0-4536-AD7C-8D35063198FB}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{ED287F81-92D0-4536-AD7C-8D35063198FB}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{ED287F81-92D0-4536-AD7C-8D35063198FB}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal

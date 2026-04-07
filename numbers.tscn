@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dwm5fuxeab6xb"]
+
+[node name="Numbers" type="Label"]
+offset_left = -117.0
+offset_top = -93.0
+offset_right = 289.0
+offset_bottom = 44.0
+theme_override_font_sizes/font_size = 100
+text = "0000"

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://x1vjdx68i1nh"]
+
+[node name="Button" type="Button"]
+offset_left = -192.0
+offset_top = 235.0
+offset_right = 220.0
+offset_bottom = 316.0
+theme_override_font_sizes/font_size = 50
+text = "¡Dale!"

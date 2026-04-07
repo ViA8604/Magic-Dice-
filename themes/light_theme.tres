@@ -1,0 +1,7 @@
+[gd_resource type="Theme" load_steps=2 format=3]
+[ext_resource path="res://themes/light_button_style.tres" type="StyleBoxFlat" id=1]
+[ext_resource path="res://themes/light_lineedit_style.tres" type="StyleBoxFlat" id=2]
+
+[theme]
+styles/"Button"/"normal" = ExtResource( 1 )
+styles/"LineEdit"/"normal" = ExtResource( 2 )

@@ -1,0 +1,19 @@
+[gd_resource type="Theme" load_steps=3 format=3]
+[ext_resource type="StyleBoxFlat" path="res://themes/light_button_style.tres" id=1]
+[ext_resource type="StyleBoxFlat" path="res://themes/light_lineedit_style.tres" id=2]
+
+[class name="Button"]
+theme_color/font_color = Color(0, 0, 0, 1)
+theme_color/font_color_hover = Color(0, 0, 0, 1)
+theme_color/font_color_pressed = Color(0, 0, 0, 1)
+theme_stylebox/normal = ExtResource(1)
+theme_stylebox/hover = ExtResource(1)
+theme_stylebox/pressed = ExtResource(1)
+
+[class name="LineEdit"]
+theme_color/font_color = Color(0, 0, 0, 1)
+theme_stylebox/normal = ExtResource(2)
+theme_stylebox/focus = ExtResource(2)
+
+[class name="Label"]
+theme_color/font_color = Color(0, 0, 0, 1)

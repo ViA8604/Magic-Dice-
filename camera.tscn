@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://b7nd6isrelvds"]
+
+[node name="Camera2D" type="Camera2D"]

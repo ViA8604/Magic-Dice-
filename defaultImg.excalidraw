@@ -1,0 +1,74 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "IdQwDj5xKPTnb2dyQ3AVV",
+      "type": "diamond",
+      "x": 745.3255004882812,
+      "y": 44.166656494140625,
+      "width": 113.84112548828125,
+      "height": 177.82553100585938,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aC",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 2052787438,
+      "version": 148,
+      "versionNonce": 1943370350,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1762395970857,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "iuQZsClm8Rnt2QQImOdso",
+      "type": "diamond",
+      "x": 16.9921875,
+      "y": 548.3333129882812,
+      "width": 116.34112548828125,
+      "height": 174.4921875,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffec99",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aD",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 636014642,
+      "version": 138,
+      "versionNonce": 1222702318,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1762395953646,
+      "link": null,
+      "locked": false
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#fffce8"
+  },
+  "files": {}
+}

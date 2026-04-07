@@ -1,0 +1,92 @@
+[gd_scene load_steps=11 format=3 uid="uid://dsdxdnhierqwf"]
+
+[ext_resource type="PackedScene" uid="uid://c7oiam0g4d62t" path="res://backImg.tscn" id="1_fos0i"]
+[ext_resource type="PackedScene" uid="uid://b7nd6isrelvds" path="res://camera.tscn" id="2_3dxm6"]
+[ext_resource type="PackedScene" uid="uid://dwm5fuxeab6xb" path="res://numbers.tscn" id="3_lgr22"]
+[ext_resource type="PackedScene" uid="uid://x1vjdx68i1nh" path="res://goButton.tscn" id="4_trn2v"]
+[ext_resource type="Script" uid="uid://cuqk8enwnfo5j" path="res://scripts/RandomBehavior.cs" id="5_03owx"]
+[ext_resource type="FontFile" uid="uid://sy8byjpdhlnd" path="res://assets/helvetica-compressed-5871d14b6903a.otf" id="5_wkp8b"]
+[ext_resource type="Script" uid="uid://cqlnmj5n1d6mt" path="res://scripts/SetImageFeat.cs" id="6_3dxm6"]
+[ext_resource type="Script" uid="uid://7xfjkwun3eio" path="res://ThemeManager.cs" id="8_trn2v"]
+[ext_resource type="Script" uid="uid://b5uuilg2i11rw" path="res://scripts/BackgroundManager.cs" id="9_bgmgr"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_03owx"]
+load_path = "res://.godot/imported/Boats_Tropics_Sky_Beach_Palma_527025_1920x1080.jpg-138ab25eb6a573ebebe2f066e24c7bab.ctex"
+
+[node name="Root" type="Node2D"]
+
+[node name="TextureRect" parent="." instance=ExtResource("1_fos0i")]
+offset_left = 5.0
+offset_top = -2.0
+offset_right = 1158.0
+offset_bottom = 1723.2296
+texture = SubResource("CompressedTexture2D_03owx")
+expand_mode = 3
+stretch_mode = 3
+
+[node name="Camera2D" parent="." instance=ExtResource("2_3dxm6")]
+position = Vector2(1539, 863)
+
+[node name="Numbers" parent="." instance=ExtResource("3_lgr22")]
+offset_left = 752.0
+offset_top = 524.0
+offset_right = 1023.0
+offset_bottom = 705.0
+theme_override_fonts/font = ExtResource("5_wkp8b")
+theme_override_font_sizes/font_size = 146
+
+[node name="Button" parent="." instance=ExtResource("4_trn2v")]
+offset_left = 738.0
+offset_top = 982.0
+offset_right = 1056.0
+offset_bottom = 1088.0
+theme_override_fonts/font = ExtResource("5_wkp8b")
+theme_override_font_sizes/font_size = 78
+text = "¡Vamos!"
+
+[node name="ResetButton" type="Button" parent="."]
+offset_left = 2209.0
+offset_top = 1281.0
+offset_right = 2469.0
+offset_bottom = 1361.0
+theme_override_fonts/font = ExtResource("5_wkp8b")
+theme_override_font_sizes/font_size = 33
+text = "Restaurar defaults"
+
+[node name="RandomBehavior" type="Node2D" parent="."]
+position = Vector2(942, 837)
+script = ExtResource("5_03owx")
+
+[node name="LineEdit" type="LineEdit" parent="."]
+offset_left = 763.0
+offset_top = 775.0
+offset_right = 1022.0
+offset_bottom = 869.0
+theme_override_fonts/font = ExtResource("5_wkp8b")
+theme_override_font_sizes/font_size = 78
+
+[node name="ImgBehavior" type="Node2D" parent="."]
+position = Vector2(584, 322)
+script = ExtResource("6_3dxm6")
+
+[node name="CheckButton" type="CheckButton" parent="."]
+offset_left = 2170.0
+offset_top = 376.0
+offset_right = 2214.0
+offset_bottom = 415.0
+scale = Vector2(4.164835, 4.3568273)
+theme_override_colors/font_color = Color(0.4315436, 0.9999998, 0.7604624, 1)
+theme_override_constants/h_separation = 20
+theme_override_fonts/font = ExtResource("5_wkp8b")
+theme_override_font_sizes/font_size = 11
+autowrap_trim_flags = 0
+
+[node name="themeMan" type="Node2D" parent="."]
+position = Vector2(612.99994, 336)
+scale = Vector2(2.8993275, 3.2000003)
+script = ExtResource("8_trn2v")
+
+[node name="BackgroundManager" type="Node" parent="."]
+script = ExtResource("9_bgmgr")
+
+[connection signal="pressed" from="CheckButton" to="themeMan" method="_on_check_button_pressed"]
